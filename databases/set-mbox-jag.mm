@@ -39,7 +39,7 @@ $( Consequences of triangle non-collinearity: vertex inequalities, the
     tgacne.c $e |- ( ph -> C e. P ) $.
     tgacne.ncol $e |- ( ph -> -. ( C e. ( A L B ) \/ A = B ) ) $.
     $( Non-collinearity of triangle ` A B C ` implies distinct vertices ` A `
-       and ` C ` .  (Contributed by JAG, 12-Aug-2026.) $)
+       and ` C ` .  (Contributed by Jorge Agra, 12-Aug-2026.) $)
     tgacne $p |- ( ph -> A =/= C ) $=
       ( ncolrot1 ncolcom ncolne1 ) AEFGHBDCIJKLMONAEFGHCDBIKJLNOMAEFGHBCDIKJLMN
       OPQRS $.
